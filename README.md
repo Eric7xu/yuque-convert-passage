@@ -49,6 +49,12 @@ bash scripts/setup.sh
 cp .env.yuque.example .env.yuque
 ```
 
+说明:
+
+- `.env.yuque.example` 是模板，供复制参考，不直接使用。
+- 真正运行读取的是 `.env.yuque`。
+- `.env.yuque` 已被 `.gitignore` 忽略，不会进入 Git 提交。
+
 编辑 `.env.yuque`，首次至少填这 3 项:
 
 - `YUQUE_USER`: 语雀登录手机号（纯数字，不加 `+86`）

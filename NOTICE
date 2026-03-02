@@ -1,0 +1,19 @@
+This project includes and modifies code from the following open source projects:
+
+1) learner0904/yuque-pdf-exporter
+   Repository: https://github.com/learner0904/yuque-pdf-exporter
+   License: GPL-2.0
+
+2) renyunkang/yuque-exporter
+   Repository: https://github.com/renyunkang/yuque-exporter
+   License: GPL-2.0
+
+Local modifications in this repository include, but are not limited to:
+- login flow compatibility fixes for the current Yuque login page
+- catalog/book resolution fixes for URL-based export
+- PDF rendering cleanup to reduce non-content UI overlays
+- retry and page readiness handling for document export
+- wrapper scripts for WSL2/Windows path normalization and cookie persistence
+- single-document smoke-test export workflow
+
+These modifications are distributed under GPL-2.0 terms, consistent with upstream licenses.
